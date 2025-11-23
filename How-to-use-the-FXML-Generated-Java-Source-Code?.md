@@ -145,7 +145,7 @@ import javafx.scene.control.SpinnerValueFactory;
 
 import java.time.DayOfWeek;
 
-public class Temp extends bs.media.gui.fxml.Temp {
+public class Temp extends org.example.fxml.generated.Temp {
     
     public Temp() {
         super();
