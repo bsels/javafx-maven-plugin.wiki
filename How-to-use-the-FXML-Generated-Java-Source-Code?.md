@@ -138,7 +138,7 @@ public abstract class Temp
 
 You can use the class by extending the generated source code.
 ```java
-package bs.media.gui;
+package org.example.fxml.usage;
 
 import javafx.collections.FXCollections;
 import javafx.scene.control.SpinnerValueFactory;
