@@ -13,7 +13,7 @@ This page explains how you can use the Java Source Code generated from the FXML 
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.RowConstraints?>
-<GridPane hgap="4.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+<fx:root type="GridPane" hgap="4.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
           prefWidth="600.0" vgap="2.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
     <columnConstraints>
         <ColumnConstraints hgrow="NEVER"/>
@@ -45,7 +45,7 @@ This page explains how you can use the Java Source Code generated from the FXML 
     <padding>
         <Insets bottom="8.0" left="8.0" right="8.0" top="8.0"/>
     </padding>
-</GridPane>
+</fx:root>
 ```
 
 This FXML will reflect to source code similar as in the next code block:
@@ -69,59 +69,61 @@ import javafx.scene.layout.RowConstraints;
 import javax.annotation.processing.Generated;
 
 
-@Generated(value="com.github.bsels.javafx.maven.plugin.io.FXMLSourceCodeBuilder", date="2026-01-01T12:36:50.590532028Z")
-public abstract class Temp {
+@Generated(value="com.github.bsels.javafx.maven.plugin.io.FXMLSourceCodeBuilder", date="2026-01-01T12:45:02.345762895Z")
+public abstract class Temp
+        extends GridPane {
 
 
-    private final GridPane $internalVariable$000;
+    private final ColumnConstraints $internalVariable$000;
     private final ColumnConstraints $internalVariable$001;
-    private final ColumnConstraints $internalVariable$002;
+    private final RowConstraints $internalVariable$002;
     private final RowConstraints $internalVariable$003;
     private final RowConstraints $internalVariable$004;
     private final RowConstraints $internalVariable$005;
-    private final RowConstraints $internalVariable$006;
+    private final Label $internalVariable$006;
     private final Label $internalVariable$007;
     private final Label $internalVariable$008;
     private final Label $internalVariable$009;
-    private final Label $internalVariable$010;
-    private final Button $internalVariable$011;
-    private final Insets $internalVariable$012;
+    private final Button $internalVariable$010;
+    private final Insets $internalVariable$011;
     protected final Spinner<Double> spinnerDouble;
     protected final Spinner<DayOfWeek> spinnerEnum;
     protected final Spinner<Integer> spinnerInteger;
 
     protected Temp() {
+        $internalVariable$000 = new ColumnConstraints();
         $internalVariable$001 = new ColumnConstraints();
-        $internalVariable$002 = new ColumnConstraints();
+        $internalVariable$002 = new RowConstraints();
         $internalVariable$003 = new RowConstraints();
         $internalVariable$004 = new RowConstraints();
         $internalVariable$005 = new RowConstraints();
-        $internalVariable$006 = new RowConstraints();
+        $internalVariable$006 = new Label();
         $internalVariable$007 = new Label();
         $internalVariable$008 = new Label();
         $internalVariable$009 = new Label();
-        $internalVariable$010 = new Label();
         spinnerInteger = new Spinner<>();
         spinnerDouble = new Spinner<>();
         spinnerEnum = new Spinner<>();
-        $internalVariable$011 = new Button();
-        $internalVariable$012 = new Insets(8.0, 8.0, 8.0, 8.0);
-        $internalVariable$000 = new GridPane();
+        $internalVariable$010 = new Button();
+        $internalVariable$011 = new Insets(8.0, 8.0, 8.0, 8.0);
 
         super();
 
-        $internalVariable$000.setHgap(4.0);
-        $internalVariable$000.setMaxHeight(Double.NEGATIVE_INFINITY);
-        $internalVariable$000.setMaxWidth(Double.NEGATIVE_INFINITY);
-        $internalVariable$000.setMinHeight(Double.NEGATIVE_INFINITY);
-        $internalVariable$000.setMinWidth(Double.NEGATIVE_INFINITY);
-        $internalVariable$000.setPrefWidth(600.0);
-        $internalVariable$000.setVgap(2.0);
-        $internalVariable$001.setHgrow(Priority.NEVER);
-        $internalVariable$002.setHalignment(HPos.RIGHT);
-        $internalVariable$002.setHgrow(Priority.SOMETIMES);
-        $internalVariable$002.setMinWidth(10.0);
-        $internalVariable$002.setPrefWidth(100.0);
+        this.setHgap(4.0);
+        this.setMaxHeight(Double.NEGATIVE_INFINITY);
+        this.setMaxWidth(Double.NEGATIVE_INFINITY);
+        this.setMinHeight(Double.NEGATIVE_INFINITY);
+        this.setMinWidth(Double.NEGATIVE_INFINITY);
+        this.setPrefWidth(600.0);
+        this.setVgap(2.0);
+        $internalVariable$000.setHgrow(Priority.NEVER);
+        $internalVariable$001.setHalignment(HPos.RIGHT);
+        $internalVariable$001.setHgrow(Priority.SOMETIMES);
+        $internalVariable$001.setMinWidth(10.0);
+        $internalVariable$001.setPrefWidth(100.0);
+        $internalVariable$002.setMinHeight(10.0);
+        $internalVariable$002.setPrefHeight(30.0);
+        $internalVariable$002.setVgrow(Priority.SOMETIMES);
         $internalVariable$003.setMinHeight(10.0);
         $internalVariable$003.setPrefHeight(30.0);
         $internalVariable$003.setVgrow(Priority.SOMETIMES);
@@ -131,16 +133,13 @@ public abstract class Temp {
         $internalVariable$005.setMinHeight(10.0);
         $internalVariable$005.setPrefHeight(30.0);
         $internalVariable$005.setVgrow(Priority.SOMETIMES);
-        $internalVariable$006.setMinHeight(10.0);
-        $internalVariable$006.setPrefHeight(30.0);
-        $internalVariable$006.setVgrow(Priority.SOMETIMES);
-        $internalVariable$007.setText("Integer spinner:");
-        GridPane.setRowIndex($internalVariable$008, 1);
-        $internalVariable$008.setText("Double spinner:");
-        GridPane.setRowIndex($internalVariable$009, 2);
-        $internalVariable$009.setText("Enum spinner:");
-        GridPane.setRowIndex($internalVariable$010, 3);
-        $internalVariable$010.setText("Button:");
+        $internalVariable$006.setText("Integer spinner:");
+        GridPane.setRowIndex($internalVariable$007, 1);
+        $internalVariable$007.setText("Double spinner:");
+        GridPane.setRowIndex($internalVariable$008, 2);
+        $internalVariable$008.setText("Enum spinner:");
+        GridPane.setRowIndex($internalVariable$009, 3);
+        $internalVariable$009.setText("Button:");
         GridPane.setColumnIndex(spinnerInteger, 1);
         spinnerInteger.setMaxWidth(1.7976931348623157E308);
         GridPane.setColumnIndex(spinnerDouble, 1);
@@ -149,16 +148,16 @@ public abstract class Temp {
         GridPane.setColumnIndex(spinnerEnum, 1);
         GridPane.setRowIndex(spinnerEnum, 2);
         spinnerEnum.setMaxWidth(1.7976931348623157E308);
-        GridPane.setColumnIndex($internalVariable$011, 1);
-        GridPane.setRowIndex($internalVariable$011, 3);
-        $internalVariable$011.setDefaultButton(true);
-        $internalVariable$011.setMnemonicParsing(false);
-        $internalVariable$011.setOnAction(this::onButtonClick);
-        $internalVariable$011.setText("Trigger some action");
-        $internalVariable$000.getColumnConstraints().addAll($internalVariable$001, $internalVariable$002);
-        $internalVariable$000.getRowConstraints().addAll($internalVariable$003, $internalVariable$004, $internalVariable$005, $internalVariable$006);
-        $internalVariable$000.getChildren().addAll($internalVariable$007, $internalVariable$008, $internalVariable$009, $internalVariable$010, spinnerInteger, spinnerDouble, spinnerEnum, $internalVariable$011);
-        $internalVariable$000.setPadding($internalVariable$012);
+        GridPane.setColumnIndex($internalVariable$010, 1);
+        GridPane.setRowIndex($internalVariable$010, 3);
+        $internalVariable$010.setDefaultButton(true);
+        $internalVariable$010.setMnemonicParsing(false);
+        $internalVariable$010.setOnAction(this::onButtonClick);
+        $internalVariable$010.setText("Trigger some action");
+        this.getColumnConstraints().addAll($internalVariable$000, $internalVariable$001);
+        this.getRowConstraints().addAll($internalVariable$002, $internalVariable$003, $internalVariable$004, $internalVariable$005);
+        this.getChildren().addAll($internalVariable$006, $internalVariable$007, $internalVariable$008, $internalVariable$009, spinnerInteger, spinnerDouble, spinnerEnum, $internalVariable$010);
+        this.setPadding($internalVariable$011);
     }
 
     protected abstract void onButtonClick(ActionEvent param0);
